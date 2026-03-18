@@ -7,7 +7,7 @@ export default function Terminal() {
   const [hoveredTech, setHoveredTech] = useState<string | null>(null);
   const [command, setCommand] = useState("");
   const [output, setOutput] = useState<string[]>([
-    'Welcome to Jaydeebryann\'s terminal. Type "help" for commands.',
+    'Welcome to Arthritisboy\'s terminal. Type "help" for commands.',
   ]);
 
   const handleCommand = (e: React.FormEvent) => {
@@ -212,7 +212,7 @@ export default function Terminal() {
           <span
             style={{ color: "#B5BAC1", fontSize: "14px", marginLeft: "10px" }}
           >
-            jaydeebryann@dev:~
+            arthritisboy@dev:~
           </span>
         </div>
 
